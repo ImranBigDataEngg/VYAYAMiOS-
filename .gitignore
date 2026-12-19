@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+dist/
+*.iml
+*.jks
+*.keystore
+__pycache__/
+.ruff_cache/
+upload.b64.txt
+ios/VYAYAM.xcodeproj/
+ios/VYAYAM/Info.plist

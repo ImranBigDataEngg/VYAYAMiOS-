@@ -1,0 +1,77 @@
+name: VYAYAM
+options:
+  bundleIdPrefix: app.vyayam
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.22"
+    CURRENT_PROJECT_VERSION: "25"
+    DEVELOPMENT_TEAM: ""
+targets:
+  VYAYAM:
+    type: application
+    platform: iOS
+    sources:
+      - path: VYAYAM
+      # The same app files as Android, copied into the app bundle as "assets".
+      - path: ../app/src/main/assets
+        type: folder
+        buildPhase: resources
+    info:
+      path: VYAYAM/Info.plist
+      properties:
+        CFBundleDisplayName: VYAYAM
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIRequiresFullScreen: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIStatusBarStyle: UIStatusBarStyleDarkContent
+        UIViewControllerBasedStatusBarAppearance: true
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: VYAYAM uses the camera only when you start camera practice, take a profile photo or scan a TV pairing code. Frames are processed on this device and are never recorded or uploaded.
+        NSPhotoLibraryUsageDescription: Choose a profile photo. It stays on this device.
+        NSLocalNetworkUsageDescription: TV browser sharing shows the current exercise guide and timer on a TV, laptop or tablet on the same Wi-Fi or this phone's hotspot.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.vyayam.training
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: VYAYAM/Info.plist
+        CODE_SIGN_STYLE: Automatic
+  VYAYAMTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [VYAYAMTests]
+    dependencies:
+      - target: VYAYAM
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.vyayam.training.tests
+        GENERATE_INFOPLIST_FILE: YES
+  VYAYAMUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [VYAYAMUITests]
+    dependencies:
+      - target: VYAYAM
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.vyayam.training.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: VYAYAM
+schemes:
+  VYAYAM:
+    build:
+      targets:
+        VYAYAM: all
+    test:
+      targets: [VYAYAMTests, VYAYAMUITests]

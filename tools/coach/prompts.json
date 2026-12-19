@@ -1,0 +1,330 @@
+[
+  {
+    "id": "goblet",
+    "name": "Goblet squat",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Goblet squat with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Hold the bell close to your chest. Keep your whole foot in contact with the floor as you sit down and stand. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "deadlift",
+    "name": "Kettlebell deadlift",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Kettlebell deadlift with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Center the handle between your feet. Move your hips back, take the handle with both hands and stand tall. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "row",
+    "name": "Supported one-arm row",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Supported one-arm row with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Brace your free hand on a stable support. Draw the bell toward your hip while keeping your chest steady. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "press",
+    "name": "Single-arm floor press",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Single-arm floor press with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Lie on the floor with the bell racked and wrist stacked over elbow. Press upward, then lower with control. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "lunge",
+    "name": "Goblet reverse lunge",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Goblet reverse lunge with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Hold the bell at your chest. Step one foot back and return with control. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "carry",
+    "name": "Suitcase carry in place",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Suitcase carry in place with one black cast-iron kettlebell, front view, textbook-correct form. Form cue: Hold the bell by one side. Stand tall and march slowly in place. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "squat",
+    "name": "Bodyweight squat",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Bodyweight squat with no equipment, side view, textbook-correct form. Form cue: Place feet comfortably apart. Bend hips and knees together and stand through your whole foot. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "pushup",
+    "name": "Push-up",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Push-up with no equipment, side view, textbook-correct form. Form cue: Set your hands under your shoulders. Keep your trunk steady as you lower and press up. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "deadbug",
+    "name": "Dead bug",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Dead bug with no equipment, side view, textbook-correct form. Form cue: Lie on your back with arms up and knees bent. Slowly extend opposite arm and leg without arching your back, then return. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "plank",
+    "name": "Forearm plank",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Forearm plank with no equipment, side view, textbook-correct form. Form cue: Place elbows below shoulders. Keep hips in line with your torso and breathe steadily. Lower your knees for support if needed. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "sideplank",
+    "name": "Bent-knee side plank",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Bent-knee side plank with no equipment, side view, textbook-correct form. Form cue: Lie on your side with knees bent and elbow below shoulder. Lift your hips to form a line from shoulder to knee. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "pike",
+    "name": "Pike push-up",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Pike push-up with no equipment, side view, textbook-correct form. Form cue: From hands and feet, lift your hips high. Bend your elbows to lower your head between your hands, then press up within a comfortable range. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "wallslide",
+    "name": "Wall slide",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Wall slide with no equipment, side view, textbook-correct form. Form cue: Face a wall with forearms resting on it. Slide them upward without shrugging or arching your back, then lower slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "calfraise",
+    "name": "Standing calf raise",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Standing calf raise with no equipment, side view, textbook-correct form. Form cue: Stand with feet hip-width apart. Use a wall for balance, rise onto the balls of both feet, pause, then slowly lower your heels. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "selfcurl",
+    "name": "Self-resisted biceps curl",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Self-resisted biceps curl with no equipment, side view, textbook-correct form. Form cue: Keep one elbow beside your ribs, palm up. Press down gently with the opposite hand while bending and straightening the working arm. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "curl",
+    "name": "Two-hand kettlebell curl",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Two-hand kettlebell curl with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Grip the sides of the handle with both hands. Keep elbows close to your ribs as you curl the bell up and lower it slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "curlhold",
+    "name": "Self-resisted curl hold",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Self-resisted curl hold with no equipment, side view, textbook-correct form. Form cue: Hold one elbow bent at a right angle, palm up. Press down with the other hand and resist without moving. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "wristext",
+    "name": "Self-resisted wrist extension",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Self-resisted wrist extension with no equipment, side view, textbook-correct form. Form cue: Rest your forearm on your thigh, palm down. Lift the back of your hand against gentle pressure from the other hand. Lower slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "wristflex",
+    "name": "Self-resisted wrist flexion",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Self-resisted wrist flexion with no equipment, side view, textbook-correct form. Form cue: Rest your forearm on your thigh, palm up. Curl your palm toward you against gentle pressure from the other hand. Lower slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "halo",
+    "name": "Kettlebell halo",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Kettlebell halo with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Hold a light bell by the handle at chest height. Circle it slowly around your head with clearance, keeping your head and ribs still. One circle is one rep. Alternate directions. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "swing",
+    "name": "Two-hand kettlebell swing",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Two-hand kettlebell swing with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Hinge and hike the bell between your thighs. Drive through your hips and let the bell float toward chest height. Hinge again as the bell returns. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "goodmorning",
+    "name": "Kettlebell good morning",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Kettlebell good morning with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Hug the bell to your chest. Soften your knees and send your hips back with a long spine. Stop at a comfortable hamstring stretch and stand tall. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "overheadpress",
+    "name": "Single-arm kettlebell overhead press",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Single-arm kettlebell overhead press with one black cast-iron kettlebell, side view, textbook-correct form. Form cue: Start with the bell resting against the outside of your forearm at shoulder height. Keep your wrist straight and ribs stacked over hips. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "dbcurl",
+    "name": "Dumbbell curl",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Dumbbell curl with one hexagonal black dumbbell, side view, textbook-correct form. Form cue: Keep one dumbbell in each hand and elbows near your sides. Curl both weights without swinging, then lower slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "dbpress",
+    "name": "Single-arm dumbbell press",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Single-arm dumbbell press with one hexagonal black dumbbell, side view, textbook-correct form. Form cue: Hold a dumbbell at shoulder height. Stand tall, press overhead without leaning, and lower with control. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "bbcurl",
+    "name": "Barbell curl",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Barbell curl with an Olympic barbell with black bumper plates, side view, textbook-correct form. Form cue: Hold the bar with palms forward and hands about shoulder width. Keep elbows still as you curl and lower the bar. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "bblift",
+    "name": "Barbell deadlift",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Barbell deadlift with an Olympic barbell with black bumper plates, side view, textbook-correct form. Form cue: Stand with the bar over midfoot. Hinge, brace and grip just outside your legs. Stand keeping the bar close, then hinge to lower. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "bandcurl",
+    "name": "Resistance band curl",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Resistance band curl with a green resistance band, side view, textbook-correct form. Form cue: Stand on the middle of the band and hold an end in each hand. Curl with elbows close to your ribs and return slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "bandpress",
+    "name": "Single-arm band press",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Single-arm band press with a green resistance band, side view, textbook-correct form. Form cue: Secure the band under your working-side foot. Start at shoulder height, press overhead with steady ribs and lower slowly. Exactly one slow, controlled repetition: set-up position until 0.8 s, the working phase until about 3.2 s, then the return phase, ending back at the start at 6 s. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "mountain",
+    "name": "Mountain",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Mountain (Tadasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Stand with feet comfortable and knees soft. Lengthen through the crown of your head and breathe evenly. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "chair",
+    "name": "Chair",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Chair (Utkatasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Sit your hips back a little and bend your knees in line with your toes. Keep your heels grounded. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "fold",
+    "name": "Standing forward fold",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Standing forward fold (Uttanasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Soften your knees and hinge from the hips. Rest your hands on your shins if the floor feels far away. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "tree",
+    "name": "Tree",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Tree (Vrksasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Stand beside a wall. Rest one foot near the opposite ankle or inner calf, away from the knee joint. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "easyseat",
+    "name": "Easy seat",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Easy seat (Sukhasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Sit on a folded towel with legs comfortably crossed. Let your shoulders drop as you breathe. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "staff",
+    "name": "Staff",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Staff (Dandasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Extend both legs forward with a soft bend in the knees. Place your hands beside your hips and sit tall. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Butterfly (Baddha Konasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Bring the soles of your feet together. Let your knees open comfortably without pushing them down. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "child",
+    "name": "Child’s pose",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Child’s pose (Balasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: From hands and knees, ease your hips toward your heels. Support your forehead or hips as needed. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "catcow",
+    "name": "Cat and cow",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Cat and cow (Marjaryasana–Bitilasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: On hands and knees, inhale into a gentle arch and exhale as you round your back. Move with your breath. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "sphinx",
+    "name": "Sphinx",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Sphinx (Salamba Bhujangasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Lie on your belly with elbows near your shoulders. Press your forearms down and lift your chest comfortably. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Bridge (Setu Bandhasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Lie on your back with knees bent. Press through both feet and lift the hips gently. Keep your neck still. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  },
+  {
+    "id": "rest",
+    "name": "Resting pose",
+    "prompt": "An original, fictional female fitness coach in her late 20s, athletic build, dark hair in a high ponytail, teal fitted training top and black leggings, light grey training shoes. Calm, focused expression. She demonstrates the Resting pose (Savasana) with no equipment, three-quarter front view, textbook-correct form. Form cue: Lie comfortably on your back. Support your knees if helpful. Relax your jaw and let the breath settle. She moves into the position in the first second, holds it steadily with slow breathing from 1 to 5 seconds, then begins to release. Anatomically correct body, two arms and two legs, realistic joints. Bright, uncluttered home-gym studio with pale green walls and a light wood floor, soft even daylight. Static camera on a tripod at hip height, full body always in frame, 16:9, no cuts, no text, no logos, no music.",
+    "duration": 6,
+    "orientation": "landscape",
+    "audio": false
+  }
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c24">
+<link rel="icon" href="data:,">
+<title>Pair VYAYAM TV</title>
+<style>
+html,body{margin:0;background:#102c24;color:#fff}
+body{padding:5vh 5vw;text-align:center;font:28px system-ui,sans-serif;font:clamp(18px,3vh,38px) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1{margin:0 0 .4em;color:#80f0de}
+#code img{width:55vh;max-width:80vw;height:auto;image-rendering:pixelated;image-rendering:-webkit-optimize-contrast;background:#fff;border-radius:12px}
+button{font:inherit;padding:.5em 1em;border-radius:.5em;border:2px solid #80f0de;background:#163d32;color:#fff}
+button:focus{outline:4px solid #d8ff9e;outline-offset:3px}
+small{display:block;margin-top:1em;color:#cfe3da;font-size:.7em}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<h1>Pair VYAYAM TV</h1>
+<p id="message">On your phone, tap <b>Scan TV code</b> and point the camera at this screen.</p>
+<div id="code"></div>
+<button id="again" type="button" hidden>Get a new code</button>
+<small>Works in TV, laptop and tablet browsers on the same Wi-Fi or phone hotspot. This page refreshes its code automatically.</small>
+<script src="/qr.js"></script>
+<script>
+// Plain ES5: must run in older smart-TV, Silk and Safari browsers.
+(function () {
+  var ticket = 'PAIR_TICKET', failures = 0, again = document.getElementById('again'),
+      message = document.getElementById('message'), code = document.getElementById('code');
+  function fresh() { location.replace('/?t=' + new Date().getTime()); }
+  again.onclick = fresh;
+  try {
+    var qr = qrcode(0, 'M');
+    qr.addData('vyayam:tv:' + ticket);
+    qr.make();
+    code.innerHTML = qr.createImgTag(8, 32, 'VYAYAM TV pairing code');
+  } catch (e) {
+    message.textContent = 'Could not draw the code. Use Manual address on the phone instead.';
+  }
+  function poll() {
+    var xhr = new XMLHttpRequest(), done = false;
+    xhr.open('GET', '/pair/' + ticket + '?t=' + new Date().getTime(), true);
+    xhr.timeout = 4000;
+    function retry() {
+      if (done) return; done = true;
+      failures++;
+      if (failures >= 3) message.textContent = 'Waiting for your phone… keep VYAYAM open and on the same Wi-Fi.';
+      // The phone came back after a long gap: the code may have expired, so get a new one.
+      setTimeout(failures > 30 ? fresh : poll, Math.min(3000, 800 + failures * 200));
+    }
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4 || done) return;
+      if (xhr.status === 200) { done = true; location.replace(xhr.responseText); return; }
+      if (xhr.status === 202) {
+        done = true;
+        if (failures >= 3) message.innerHTML = 'On your phone, tap <b>Scan TV code</b> and point the camera at this screen.';
+        failures = 0;
+        setTimeout(poll, 1000);
+        return;
+      }
+      if (xhr.status === 410) {
+        done = true;
+        code.hidden = true;
+        message.textContent = 'Code expired. Getting a new one…';
+        again.hidden = false;
+        setTimeout(fresh, 1500);
+        return;
+      }
+      if (xhr.status !== 0) retry();
+    };
+    xhr.onerror = retry;
+    xhr.ontimeout = retry;
+    try { xhr.send(); } catch (e) { retry(); }
+  }
+  poll();
+})();
+</script>
+</body>
+</html>

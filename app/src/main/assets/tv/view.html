@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#102c24">
+<link rel="icon" href="data:,">
+<title>VYAYAM TV</title>
+<style>
+html,body{height:100%;margin:0;background:#102c24;color:#fff}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;-webkit-text-size-adjust:100%;overflow:hidden}
+/* 5% inset keeps everything inside TV overscan. */
+#app{position:absolute;top:5%;right:5%;bottom:5%;left:5%;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-orient:vertical;-webkit-flex-direction:column;flex-direction:column}
+header{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
+h1{margin:0;font-size:2.4vmax;letter-spacing:.08em;color:#80f0de}
+#stage{-webkit-box-flex:1;-webkit-flex:1;flex:1;min-height:0;position:relative;margin:2vmin 0}
+video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;background:#e6ebe1;border-radius:1.2vmin}
+#idle{position:absolute;top:0;left:0;right:0;bottom:0;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center;text-align:center;font-size:3vmax;padding:0 5%}
+footer{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
+#label{font-size:3vmax;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:2vmin}
+#clock{font-size:6vmax;font-weight:700;font-variant-numeric:tabular-nums;color:#d8ff9e;min-width:3ch;text-align:right}
+#status{font-size:1.8vmax;color:#cfe3da;min-height:1.2em}
+button{font:inherit;font-size:1.8vmax;padding:.5em 1em;border-radius:.5em;border:2px solid #80f0de;background:#163d32;color:#fff;cursor:pointer}
+button:focus{outline:4px solid #d8ff9e;outline-offset:3px}
+[hidden]{display:none!important}
+@media (orientation:portrait){h1{font-size:3.6vmin}#label{font-size:4.5vmin}#clock{font-size:10vmin}#idle{font-size:5vmin}#status,button{font-size:3.4vmin}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header><h1>VYAYAM</h1><span><button id="play" type="button" hidden>Play guide</button> <button id="full" type="button" hidden>Full screen</button></span></header>
+  <div id="stage">
+    <video id="video" muted playsinline webkit-playsinline loop preload="auto" aria-label="Exercise guide"></video>
+    <div id="idle">Start an exercise on your phone.</div>
+  </div>
+  <footer><div id="label"></div><div id="clock" aria-live="off"></div></footer>
+  <div id="status" role="status"></div>
+</div>
+<script>
+// Plain ES5 on purpose: older smart-TV, Silk and Safari browsers must run this page.
+(function () {
+  var video = document.getElementById('video'), idle = document.getElementById('idle'),
+      labelEl = document.getElementById('label'), clockEl = document.getElementById('clock'),
+      statusEl = document.getElementById('status'), playBtn = document.getElementById('play'),
+      fullBtn = document.getElementById('full');
+  var guide = '', wantPlay = false, failures = 0, lastSeq = -1, timer = 0;
+  var canMp4 = !!video.canPlayType && video.canPlayType('video/mp4; codecs="avc1.4d401f"') !== '';
+  var canWebm = !!video.canPlayType && video.canPlayType('video/webm; codecs="vp8"') !== '';
+
+  function text(el, value) { if (el.textContent !== value) el.textContent = value; }
+
+  function setSource(id) {
+    // H.264 first (Safari, iPad, TVs, Edge, Chrome); VP8 WebM for browsers without H.264.
+    var order = canMp4 || !canWebm ? ['mp4', 'webm'] : ['webm', 'mp4'];
+    video.setAttribute('data-try', '0');
+    video.setAttribute('data-order', order.join(','));
+    video.src = id + '.' + order[0];
+    try { video.load(); } catch (e) {}
+  }
+  video.onerror = function () {
+    if (!guide) return;
+    var order = (video.getAttribute('data-order') || 'mp4,webm').split(','), n = +video.getAttribute('data-try') + 1;
+    if (n < order.length) {
+      video.setAttribute('data-try', String(n));
+      video.src = guide + '.' + order[n];
+      try { video.load(); } catch (e) {}
+      if (wantPlay) start();
+    } else {
+      text(statusEl, 'This browser cannot play the guide video. The timer still follows your phone.');
+    }
+  };
+
+  function start() {
+    var p;
+    try { p = video.play(); } catch (e) { playBtn.hidden = false; return; }
+    if (p && typeof p.then === 'function') {
+      p.then(function () { playBtn.hidden = true; }, function () { if (wantPlay) { playBtn.hidden = false; focus(playBtn); } });
+    }
+  }
+  function focus(el) { try { el.focus(); } catch (e) {} }
+  playBtn.onclick = function () { start(); };
+
+  // Full screen where the browser allows it (TV browsers, desktop, iPad). iPhone Safari has no page full screen.
+  var root = document.documentElement;
+  var requestFs = root.requestFullscreen || root.webkitRequestFullscreen || root.mozRequestFullScreen || root.msRequestFullscreen;
+  function inFs() { return document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement || document.msFullscreenElement; }
+  if (requestFs) {
+    fullBtn.hidden = false;
+    fullBtn.onclick = function () {
+      if (inFs()) {
+        var exit = document.exitFullscreen || document.webkitExitFullscreen || document.mozCancelFullScreen || document.msExitFullscreen;
+        if (exit) exit.call(document);
+      } else {
+        try { var r = requestFs.call(root); if (r && r.then) r.then(null, function () {}); } catch (e) {}
+      }
+    };
+  }
+
+  function apply(s) {
+    if (s.guide !== guide) {
+      guide = s.guide || '';
+      if (guide) setSource(guide);
+      else { video.removeAttribute('src'); try { video.load(); } catch (e) {} }
+    }
+    idle.hidden = !!guide;
+    text(labelEl, s.label || '');
+    text(clockEl, s.clock || '');
+    wantPlay = !!(guide && s.playing);
+    if (!wantPlay) { if (!video.paused) video.pause(); playBtn.hidden = true; return; }
+    var rate = +s.rate || 1;
+    try { if (video.playbackRate !== rate) video.playbackRate = rate; } catch (e) {}
+    if (video.paused) start();
+  }
+
+  function schedule(ms) { clearTimeout(timer); timer = setTimeout(poll, ms); }
+  function poll() {
+    var xhr = new XMLHttpRequest(), done = false;
+    xhr.open('GET', 'state?t=' + new Date().getTime(), true);
+    xhr.timeout = 4000;
+    function fail() {
+      if (done) return; done = true;
+      failures++;
+      if (failures >= 3) {
+        text(statusEl, failures >= 20 ? 'Phone not reachable. Keep VYAYAM open on the phone, on the same Wi-Fi.' : 'Reconnecting to your phone…');
+        if (!video.paused) video.pause();
+      }
+      schedule(Math.min(3000, 400 + failures * 200));
+    }
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4 || done) return;
+      if (xhr.status === 200) {
+        var s;
+        try { s = JSON.parse(xhr.responseText); } catch (e) { fail(); return; }
+        done = true;
+        if (failures >= 3) text(statusEl, '');
+        failures = 0;
+        if (s.seq !== lastSeq || wantPlay !== !!(s.guide && s.playing)) { lastSeq = s.seq; apply(s); }
+        else if (wantPlay && video.paused && playBtn.hidden) start();
+        schedule(500);
+      } else if (xhr.status === 404 || xhr.status === 410) {
+        // Sharing restarted on the phone: go back to the pairing page for a fresh code.
+        done = true;
+        location.replace('/');
+      } else if (xhr.status !== 0) {
+        fail();
+      }
+    };
+    xhr.onerror = fail;
+    xhr.ontimeout = fail;
+    try { xhr.send(); } catch (e) { fail(); }
+  }
+
+  // Resume promptly when the tab becomes visible again (laptops, tablets).
+  var hiddenKey = 'hidden' in document ? 'hidden' : 'webkitHidden' in document ? 'webkitHidden' : null;
+  if (hiddenKey && document.addEventListener) {
+    document.addEventListener(hiddenKey === 'hidden' ? 'visibilitychange' : 'webkitvisibilitychange', function () {
+      if (!document[hiddenKey]) schedule(0);
+    }, false);
+  }
+  poll();
+})();
+</script>
+</body>
+</html>

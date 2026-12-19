@@ -1,0 +1,248 @@
+{
+  "bandcurl": {
+    "file": "bandcurl.mp4",
+    "sha256": "179d52b80c17766f61a2d6759e2942a1580abe5fd73e2e15322d90bedd33014d",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "1.4,1.9,2.6,4.4"
+  },
+  "bandpress": {
+    "file": "bandpress.mp4",
+    "sha256": "935309baea157fbc562a69348468bdf8a7a30f63938d5b95c6dafb9e7f0b8cba",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "3.8,4.1,6.6,8.5"
+  },
+  "bbcurl": {
+    "file": "bbcurl.mp4",
+    "sha256": "543ad9c70b3ba56b6bee4593ed8f38eb66eb96fbe928cd16f9de0b3ae947c97f",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.5,4.0,7.0"
+  },
+  "bblift": {
+    "file": "bblift.mp4",
+    "sha256": "004368da9c08b43b60f3da1e22b9f7dafb77ebfa25cb3eaee65e8e7c137f0093",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "2.5,3.5,5.5,7.5"
+  },
+  "bridge": {
+    "file": "bridge.mp4",
+    "sha256": "ee01ccb51e4a2b3acaa0a151579017eacf1e0b844d28858f20437fe8c32baf52",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,2.5,6.5,8.5"
+  },
+  "butterfly": {
+    "file": "butterfly.mp4",
+    "sha256": "5beb609a316d1e6ea9202984c939ded909408064c97c1e6a5c3f1cbef382d324",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.3,1.5,6.2,7.5"
+  },
+  "calfraise": {
+    "file": "calfraise.mp4",
+    "sha256": "75b08bbde7366833510a3a238ef67239cbd943d3775f8f7f90a84a4dc0a4e679",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "2.5,3.8,6.6,7.6"
+  },
+  "carry": {
+    "file": "carry.mp4",
+    "sha256": "2a51fa6ffa39d5c7bff7525f33af3e8a46d5db756e2e871cb233d4d8d8e5b50f",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "1.4,1.9,4.8,6.9"
+  },
+  "catcow": {
+    "file": "catcow.mp4",
+    "sha256": "1efd559c8e51d0c83fc94577dc584fc0f3e6d8b461f1bf63046d87b084591fc6",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.0,5.0,9.5"
+  },
+  "chair": {
+    "file": "chair.mp4",
+    "sha256": "e7a4766d0013c44de596dcd3c23bf556c9b2f2371ce2a976aa7b1c558ee76199",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.3,6.5,9.5"
+  },
+  "child": {
+    "file": "child.mp4",
+    "sha256": "84c9191bc81c14d899d2a4a29f99271a97c0d89860c304373f9716aebec46d14",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "2.0,4.0,8.0,9.8"
+  },
+  "curl": {
+    "file": "curl.mp4",
+    "sha256": "d5a7e1335b3a5b0a7e4d4ad4a8bef0bb13d0a7a6b5df4e451fbf17ddceaccc61",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "4.2,4.6,5.7,6.8"
+  },
+  "curlhold": {
+    "file": "curlhold.mp4",
+    "sha256": "f9b20969af20d49d96837b52cf29eb091425bd0c1c606ea667606f7f2c5ac8ae",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "2.6,3.3,5.0,5.4"
+  },
+  "dbcurl": {
+    "file": "dbcurl.mp4",
+    "sha256": "4fed1a8474b4ac1c67e721c3d6f26058749c06e8753a7ea2ede58eb500be587b",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,0.6,2.5,6.0"
+  },
+  "dbpress": {
+    "file": "dbpress.mp4",
+    "sha256": "530326c32c697aadfd28a3b8e78d054107355298f61a2476ddd8ea021a9f9bf3",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/leftOut2, 2026-12-08)",
+    "phase_keys": "0.3,1.5,7.8,9.2"
+  },
+  "deadbug": {
+    "file": "deadbug.mp4",
+    "sha256": "31a4102e47ce5c5d77957b475b52b164b5617350fa79b8acd86a6488e69fb85a",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,0.8,4.5,9.0"
+  },
+  "deadlift": {
+    "file": "deadlift.mp4",
+    "sha256": "431938e37aad2f39661f3d317772139f2331c2f9f4fcc33fd706a3145d0347b3",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,2.5,5.5,8.5"
+  },
+  "easyseat": {
+    "file": "easyseat.mp4",
+    "sha256": "db0082b0d39b247e35a4ff5ef0bb4e0421d4b490ca1e010a0594e1dd1e60aeac",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "3.3,3.8,7.8,9.0"
+  },
+  "fold": {
+    "file": "fold.mp4",
+    "sha256": "74841e0d4d697b9b0ebb615c864e32a94ec8ec71245c0af5770fd31406968c8c",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,2.5,6.5,9.5"
+  },
+  "goblet": {
+    "file": "goblet.mp4",
+    "sha256": "dd43eb20d63ad730855ac67f3de4280b6c5d3af472d24f3b311111803270e725",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,1.5,5.5,9.0"
+  },
+  "goodmorning": {
+    "file": "goodmorning.mp4",
+    "sha256": "d8ddbdcd2cf9647c7cb92c66e8f4b6b66da3828fcc31ebb18d17cbbc61444c98",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "1.8,2.5,5.5,7.5"
+  },
+  "halo": {
+    "file": "halo.mp4",
+    "sha256": "47e68a9e4de0e7490a58d4b5dff3f57e10109889e69867d96190586698fe710d",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.5,5.0,8.0"
+  },
+  "lunge": {
+    "file": "lunge.mp4",
+    "sha256": "e86ea720c997ca87c3a4ba008d3f99375b00fd91ff5afb7151baf717bf18fd8e",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,1.5,6.0,9.5"
+  },
+  "mountain": {
+    "file": "mountain.mp4",
+    "sha256": "50fd6c720a196cd4c91f332680e988f487125ca080e295f7c40bea7546c62097",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.0,6.0,8.0"
+  },
+  "overheadpress": {
+    "file": "overheadpress.mp4",
+    "sha256": "28db9f10b248acd19a807835f8f5cbcbeebf303110aa37236b0d0cb2bf4bbcaa",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "2.0,3.6,7.6,8.6"
+  },
+  "pike": {
+    "file": "pike.mp4",
+    "sha256": "8b6bbe605c913262d9a22b201efe4b99c5443ba08ac4a4a2ef915d16d109b25d",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,2.5,6.0,8.5"
+  },
+  "plank": {
+    "file": "plank.mp4",
+    "sha256": "7c0494abb29a8260a0287c5ad589bdf6da22a079e8283a3823abe74d90b1f51f",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,2.5,6.8,9.0"
+  },
+  "press": {
+    "file": "press.mp4",
+    "sha256": "0790b0f466c53832def0affdba9ea66c62134b3a8630aa1a2482d12e824f2da3",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,0.8,4.5,7.0"
+  },
+  "pushup": {
+    "file": "pushup.mp4",
+    "sha256": "557b6df727db4be5148fa351876f7e1de338ef41cd70329fa72e4756d1fa4e3d",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "1.5,3.0,5.0,7.0"
+  },
+  "rest": {
+    "file": "rest.mp4",
+    "sha256": "f419d74622a44d9c7697f69c46b7b81f26acd430ce95cae7d5e37ce52e4b2d3a",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.3,2.8,7.8,9.5"
+  },
+  "row": {
+    "file": "row.mp4",
+    "sha256": "ac94f42c674659710ee8e4044b78fe1a01adf4e42bb0ef48b805a8d7df99f239",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,1.2,3.5,5.5"
+  },
+  "selfcurl": {
+    "file": "selfcurl.mp4",
+    "sha256": "541817dea473f0f760c54b98e639206c30fb4a90f2a3fddcd48348d66b6d29ab",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "5.3,5.7,6.7,8.4"
+  },
+  "sideplank": {
+    "file": "sideplank.mp4",
+    "sha256": "4f535190d7b050da6c12f104feb2144266d15d3a1a0186e93ff2d929a0372f77",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "1.5,3.2,8.5,9.95"
+  },
+  "sphinx": {
+    "file": "sphinx.mp4",
+    "sha256": "006a099b076c594ebeb15e8740826b1099884bb51879b863a8116a213857bf2e",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.3,2.5,7.0,9.8"
+  },
+  "squat": {
+    "file": "squat.mp4",
+    "sha256": "7af796193114bc1b4bab14dfaf6b5ab86161c8f1693d7be0a5ad7d1dfe68cad6",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,2.0,5.5,9.0"
+  },
+  "staff": {
+    "file": "staff.mp4",
+    "sha256": "2e34d406922bc00990770472d32ef3b724939681e7cf99e37a6f7a57c960a3a5",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.8,2.5,7.8,9.8"
+  },
+  "swing": {
+    "file": "swing.mp4",
+    "sha256": "970832e8bd0411b9b3fbcdb49a523b1c6d24ed64c67b175e3a83c477e11555b9",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0.5,3.0,4.6,6.5"
+  },
+  "tree": {
+    "file": "tree.mp4",
+    "sha256": "b06fdafe4d656d7b5b766c7bba2dfa359987b5be353db4817d36e57bbf56a221",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE, 2026-12-08)",
+    "phase_keys": "0,1.5,7.0,9.8"
+  },
+  "wallslide": {
+    "file": "wallslide.mp4",
+    "sha256": "8d718dd944683581bfa1c34282b067b9e8a76df80c4cfcc7f9e2eaf8967e5a98",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/leftOut2, 2026-12-08)",
+    "phase_keys": "0.5,2.8,5.5,8.5"
+  },
+  "wristext": {
+    "file": "wristext.mp4",
+    "sha256": "da0ffa4d775d6dc8614990809fb07ae74222eb748e2d95913dd06b6df7821a99",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "7.4,7.8,8.8,9.9"
+  },
+  "wristflex": {
+    "file": "wristflex.mp4",
+    "sha256": "e8ca7421eb3ec602fa92266de0fc1250d1ce457ce3a75fe5ff42c32e734c0bcc",
+    "origin": "AI-generated coach clip supplied by Imran (VYAYAM_WATCH_GUIDE/prompts14, 2026-12-08)",
+    "phase_keys": "3.5,4.5,7.5,9.0"
+  }
+}

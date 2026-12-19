@@ -1,0 +1,198 @@
+name: Android and iOS build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Domain tests
+        run: |
+          for t in tests/*.test.cjs; do echo "::group::$t"; node "$t"; echo "::endgroup::"; done
+
+  tv-cast:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright browsers (Chromium, Firefox, WebKit)
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium firefox webkit
+      - name: TV casting in every browser engine
+        env:
+          TV_REQUIRE_ALL: "1"
+        run: python tests/tv_checks.py
+
+  build:
+    needs: [test, tv-cast]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Install SDK packages (preinstalled SDK on the runner)
+        run: |
+          SDKM=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)
+          yes | "$SDKM" --licenses > /dev/null
+          "$SDKM" "platforms;android-36" "build-tools;35.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Debug APK
+        run: ./gradlew --no-daemon :app:assembleDebug
+
+      - name: Restore upload key
+        id: key
+        env:
+          KEYSTORE_B64: ${{ secrets.VYAYAM_UPLOAD_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            echo "path=$RUNNER_TEMP/upload.jks" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No signing secrets set; release AAB/APK will be unsigned."
+          fi
+
+      - name: Release AAB and APK
+        env:
+          VYAYAM_UPLOAD_KEYSTORE: ${{ steps.key.outputs.path }}
+          VYAYAM_UPLOAD_STORE_PASSWORD: ${{ secrets.VYAYAM_UPLOAD_STORE_PASSWORD }}
+          VYAYAM_UPLOAD_ALIAS: ${{ secrets.VYAYAM_UPLOAD_ALIAS }}
+          VYAYAM_UPLOAD_KEY_PASSWORD: ${{ secrets.VYAYAM_UPLOAD_KEY_PASSWORD }}
+        run: ./gradlew --no-daemon :app:bundleRelease :app:assembleRelease
+
+      - name: Remove key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/upload.jks"
+
+      - name: Collect outputs
+        run: |
+          mkdir -p out
+          V=$(python3 -c "import json;print(json.load(open('app/src/main/assets/release.json'))['name'])")
+          cp app/build/outputs/apk/debug/app-debug.apk "out/VYAYAM-$V-debug.apk"
+          cp app/build/outputs/bundle/release/*.aab "out/VYAYAM-$V-release.aab"
+          cp app/build/outputs/apk/release/*.apk "out/" 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vyayam-android
+          path: out/
+          retention-days: 30
+
+
+  ios:
+    needs: test
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          cd ios && xcodegen generate
+      - name: Version from release.json
+        run: |
+          echo "VERSION=$(python3 -c "import json;print(json.load(open('app/src/main/assets/release.json'))['name'])")" >> "$GITHUB_ENV"
+          echo "BUILD=$(python3 -c "import json;print(json.load(open('app/src/main/assets/release.json'))['code'])")" >> "$GITHUB_ENV"
+      - name: Pick an iPhone simulator
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          devices = [d for runtime, ds in json.load(sys.stdin)['devices'].items() if 'iOS' in runtime for d in ds]
+          phones = [d for d in devices if d['name'].startswith('iPhone')]
+          print((phones or devices)[-1]['udid'])")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl list devices | grep "$UDID"
+      - name: Unit and UI tests on the simulator
+        run: |
+          cd ios
+          xcodebuild test -project VYAYAM.xcodeproj -scheme VYAYAM -destination "id=$UDID" \
+            -resultBundlePath ../ios-tests.xcresult MARKETING_VERSION="$VERSION" CURRENT_PROJECT_VERSION="$BUILD" -quiet
+      - name: Screenshots from the UI test
+        if: always()
+        run: |
+          mkdir -p shots out
+          xcrun xcresulttool export attachments --path ios-tests.xcresult --output-path shots || true
+          ls -la shots
+          python3 - <<'PY'
+          import json, os, shutil
+          manifest = os.path.join("shots", "manifest.json")
+          if os.path.exists(manifest):
+              for test in json.load(open(manifest)):
+                  for a in test.get("attachments", []):
+                      name = a.get("suggestedHumanReadableName", a["exportedFileName"]).split("_")[0]
+                      shutil.copy(os.path.join("shots", a["exportedFileName"]), f"out/iOS-screenshot-{name}.png")
+          PY
+          ls out
+      - name: Unsigned iPhone/iPad app (.ipa)
+        run: |
+          cd ios
+          xcodebuild build -project VYAYAM.xcodeproj -scheme VYAYAM -configuration Release -sdk iphoneos \
+            -destination generic/platform=iOS -derivedDataPath ../ios-build \
+            MARKETING_VERSION="$VERSION" CURRENT_PROJECT_VERSION="$BUILD" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -quiet
+          cd ..
+          mkdir -p Payload
+          cp -R ios-build/Build/Products/Release-iphoneos/VYAYAM.app Payload/
+          zip -qry "out/VYAYAM-$VERSION-ios-unsigned.ipa" Payload
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vyayam-ios
+          path: out/
+          retention-days: 30
+
+  release:
+    needs: [build, ios]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dl
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out
+          cp dl/vyayam-android/* dl/vyayam-ios/* out/
+          (cd out && sha256sum *.apk *.aab *.ipa > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          VERSION=$(python3 -c "import json;print(json.load(open('app/src/main/assets/release.json'))['name'])")
+          TAG="v${VERSION}"
+          SIGNED=$([ -n "${{ secrets.VYAYAM_UPLOAD_KEYSTORE_B64 }}" ] && echo "signed" || echo "unsigned (add the upload-key secrets to sign)")
+          NOTES="Built from ${GITHUB_SHA::7}. Android: debug APK installs on Android 8.0+; release AAB/APK ${SIGNED}. iOS: unsigned .ipa for iPhone and iPad (iOS 15+), install by sideloading with your Apple ID (see README). Checksums in SHA256SUMS.txt."
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release edit "$TAG" --notes "$NOTES"
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "VYAYAM $VERSION" --notes "$NOTES"
+          fi
+          gh release upload "$TAG" out/* --clobber

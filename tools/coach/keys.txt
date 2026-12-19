@@ -1,0 +1,45 @@
+# Phase keys for the coach clips imported on 2026-12-08 (source seconds):
+# set-up, main phase starts, return starts, rep ends. See import_videos.py.
+bbcurl=0,1.5,4.0,7.0
+bridge=0,2.5,6.5,8.5
+butterfly=0.3,1.5,6.2,7.5
+carry=1.4,1.9,4.8,6.9
+catcow=0,1.0,5.0,9.5
+chair=0,1.3,6.5,9.5
+child=2.0,4.0,8.0,9.8
+dbcurl=0,0.6,2.5,6.0
+deadbug=0,0.8,4.5,9.0
+deadlift=0,2.5,5.5,8.5
+fold=0,2.5,6.5,9.5
+goblet=0.5,1.5,5.5,9.0
+halo=0,1.5,5.0,8.0
+lunge=0.5,1.5,6.0,9.5
+mountain=0,1.0,6.0,8.0
+pike=0.5,2.5,6.0,8.5
+plank=0.5,2.5,6.8,9.0
+press=0,0.8,4.5,7.0
+pushup=1.5,3.0,5.0,7.0
+rest=0.3,2.8,7.8,9.5
+row=0.5,1.2,3.5,5.5
+sideplank=1.5,3.2,8.5,9.95
+sphinx=0.3,2.5,7.0,9.8
+squat=0.5,2.0,5.5,9.0
+staff=0.8,2.5,7.8,9.8
+swing=0.5,3.0,4.6,6.5
+tree=0,1.5,7.0,9.8
+# Second batch (prompts14, 2026-12-08); the first 1-4 s show a stray kettlebell and are skipped.
+bandcurl=1.4,1.9,2.6,4.4
+bandpress=3.8,4.1,6.6,8.5
+bblift=2.5,3.5,5.5,7.5
+calfraise=2.5,3.8,6.6,7.6
+curl=4.2,4.6,5.7,6.8
+curlhold=2.6,3.3,5.0,5.4
+easyseat=3.3,3.8,7.8,9.0
+goodmorning=1.8,2.5,5.5,7.5
+overheadpress=2.0,3.6,7.6,8.6
+selfcurl=5.3,5.7,6.7,8.4
+wristext=7.4,7.8,8.8,9.9
+wristflex=3.5,4.5,7.5,9.0
+# Third batch (leftOut2, 2026-12-08)
+dbpress=0.3,1.5,7.8,9.2
+wallslide=0.5,2.8,5.5,8.5

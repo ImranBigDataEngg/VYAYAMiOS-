@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+def releaseInfo = new groovy.json.JsonSlurper().parse(file('src/main/assets/release.json'))
+android {
+    namespace 'app.vyayam.training'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    def uploadKey = System.getenv('VYAYAM_UPLOAD_KEYSTORE')
+    signingConfigs {
+        if (uploadKey) {
+            upload {
+                storeFile file(uploadKey)
+                storePassword System.getenv('VYAYAM_UPLOAD_STORE_PASSWORD')
+                keyAlias System.getenv('VYAYAM_UPLOAD_ALIAS')
+                keyPassword System.getenv('VYAYAM_UPLOAD_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (uploadKey) signingConfig signingConfigs.upload
+        }
+    }
+    defaultConfig {
+        applicationId 'app.vyayam.training'
+        minSdk 26
+        targetSdk 36
+        versionCode releaseInfo.code
+        versionName releaseInfo.name
+        resValue "string", "recovery_credit", "Built by ImranI · VYAYAM v${releaseInfo.name} · Build ${releaseInfo.code}"
+    }
+}

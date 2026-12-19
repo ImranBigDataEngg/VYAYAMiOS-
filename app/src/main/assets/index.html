@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f6f6ef" />
+    <title>VYAYAM · Training journal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img class="mark" src="logo.webp" alt=""> VYAYAM
+      </div>
+      <span class="today" id="today"></span>
+      <select id="language" aria-label="Language">
+        <option lang="en" value="en">English</option>
+        <option lang="hi" value="hi">हिन्दी</option>
+        <option lang="mr" value="mr">मराठी</option>
+        <option lang="es" value="es">Español</option>
+        <option lang="ar" value="ar">العربية</option>
+        <option lang="zh-Hans" value="zh-Hans">简体中文</option>
+        <option lang="ta" value="ta">தமிழ்</option>
+        <option lang="te" value="te">తెలుగు</option>
+        <option lang="pa" value="pa">ਪੰਜਾਬੀ</option>
+        <option lang="kn" value="kn">ಕನ್ನಡ</option>
+        <option lang="fr" value="fr">Français</option>
+      </select>
+    </header>
+    <div class="cast-tools"><a href="/cast" class="link">Cast to TV</a></div>
+    <main id="app"></main>
+    <footer class="app-credit">
+      Built by ImranI <span aria-hidden="true">·</span>
+      <span data-release></span>
+      <button class="link" data-act="privacy">Privacy policy</button>
+    </footer>
+    <nav id="nav" aria-label="Main navigation"></nav>
+    <div id="notice" role="status"></div>
+    <dialog id="dialog">
+      <form method="dialog">
+        <button class="close" aria-label="Close dialog" value="cancel">
+          ×
+        </button>
+      </form>
+      <div id="dialogBody"></div>
+      <footer class="dialog-credit">
+        Built by ImranI · <span data-release></span>
+      </footer>
+    </dialog>
+    <dialog id="movementDialog" aria-labelledby="filmTitle">
+      <div class="film-header">
+        <div>
+          <small id="filmType"></small>
+          <h2 id="filmTitle"></h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" aria-label="Close movement guide" autofocus>
+            ×
+          </button>
+        </form>
+      </div>
+      <video
+        id="filmVideo"
+        preload="auto"
+        muted
+        playsinline
+        aria-labelledby="filmTitle"
+        aria-describedby="filmCue"
+      ></video>
+      <div class="film-body">
+        <p id="filmStatus" role="status"></p>
+        <div class="film-progress">
+          <input
+            id="filmSeek"
+            type="range"
+            min="0"
+            max="6"
+            step=".05"
+            aria-label="Guide position in seconds"
+          /><output id="filmTime"></output>
+        </div>
+        <div class="film-transport">
+          <button id="filmBack" data-transport aria-label="Back one second">
+            −1 s</button
+          ><button id="filmPlay" data-transport>Play</button
+          ><button
+            id="filmForward"
+            data-transport
+            aria-label="Forward one second"
+          >
+            +1 s
+          </button>
+        </div>
+        <div class="film-options">
+          <label
+            >Speed<select id="filmRate">
+              <option value="0.25">0.25×</option>
+              <option value="0.5" selected>0.5×</option>
+              <option value="1">1×</option>
+            </select></label
+          ><button id="filmLoop" aria-pressed="true">Loop</button
+          ><button id="filmMirror" aria-pressed="false">Mirror</button>
+        </div>
+        <div id="filmChapters" aria-label="Movement phases"></div>
+        <p id="filmCue"></p>
+        <div id="filmAnatomy"></div>
+      </div>
+      <footer class="dialog-credit">
+        Built by ImranI · <span data-release></span>
+      </footer>
+    </dialog>
+    <dialog id="tvScanner" aria-labelledby="tvScanTitle">
+      <h2 id="tvScanTitle">Scan TV code</h2>
+      <video muted playsinline hidden style="width:100%;max-height:48vh"></video>
+      <p role="status"></p>
+      <button class="btn" type="button">Close</button>
+    </dialog>
+    <dialog id="paceDialog" aria-labelledby="paceTitle">
+      <h2 id="paceTitle"></h2>
+      <video id="paceVideo" muted playsinline loop hidden style="width:100%;max-height:36vh"></video>
+      <p id="paceVideoStatus" role="status" hidden>Guide unavailable</p>
+      <p id="pacePhase" role="status"></p><output id="paceClock"></output>
+      <div class="fields">
+        <label id="paceLength">Seconds per rep<input id="paceSeconds" type="number" min="1" max="60" value="3"></label>
+        <label>10-second break<select id="paceBreak"><option value="set">After each set</option><option value="rep">After each rep</option></select></label>
+      </div>
+      <label><input type="checkbox" id="paceMusic" checked> Music</label>
+      <div class="actions"><button id="paceToggle" class="btn">Start timer</button><button id="paceClose" class="outline">Close timer</button></div>
+    </dialog>
+    <dialog id="avatarSetup" aria-labelledby="avatarTitle">
+      <form id="avatarForm" class="profile-form">
+        <h2 id="avatarTitle">Training avatar</h2>
+        <p>Choose your avatar, goal and equipment to personalize your plan.</p>
+        <fieldset id="avatarChoices"><legend>Choose an avatar</legend></fieldset>
+        <fieldset id="headshot"><legend>Profile photo</legend>
+          <div class="photo-row">
+            <div class="photo-frame">
+              <img id="photoPreview" alt="Profile photo" hidden>
+              <video id="photoCamera" muted playsinline hidden></video>
+            </div>
+            <div class="photo-actions">
+              <button class="outline" type="button" id="startPhoto">Open camera</button>
+              <button class="btn" type="button" id="takePhoto" hidden>Take photo</button>
+              <button class="outline" type="button" id="choosePhoto">Choose from gallery</button>
+              <button class="outline" type="button" id="removePhoto" hidden>Remove photo</button>
+            </div>
+          </div>
+          <input type="file" accept="image/*" id="photoFile" hidden>
+          <p role="status" id="photoStatus"></p>
+        </fieldset>
+        <div class="avatar-pickers">
+          <label>Training goal<select name="goal"></select></label>
+          <label>Available equipment<select name="equipment"></select></label>
+        </div>
+        <div id="avatarExtraTools"></div>
+        <div class="actions avatar-actions"><button class="btn" type="submit">Save avatar</button>
+          <button class="outline" type="button" id="skipAvatar">Skip</button></div>
+      </form>
+    </dialog>
+    <dialog id="appTour" aria-labelledby="tourTitle">
+      <small id="tourCount"></small><h2 id="tourTitle"></h2><p id="tourText"></p>
+      <div class="actions"><button class="outline" id="skipTour">Skip tour</button>
+      <button class="outline" id="prevTour">Back</button><button class="btn" id="nextTour">Next</button></div>
+    </dialog>
+    <dialog id="dailyQuote" aria-labelledby="quoteHeading" aria-describedby="quoteWords">
+      <div class="quote-sheet"><h2 id="quoteHeading">Daily inspiration</h2>
+      <blockquote id="quoteWords"></blockquote>
+      <cite translate="no"></cite>
+      <small translate="no" lang="en" dir="auto"></small>
+      <button class="btn" type="button">Continue</button></div>
+    </dialog>
+    <script src="messages.js"></script>
+    <script src="i18n.js"></script>
+    <script src="core.js"></script>
+    <script src="range.js"></script>
+    <script src="coach.js"></script>
+    <script src="anatomy.js"></script>
+    <script src="programs.js"></script>
+    <script src="guides.js"></script>
+    <script src="avatar.js"></script>
+    <script src="yoga.js"></script>
+    <script src="app.js"></script>
+    <script src="pace.js"></script>
+    <script src="qr/jsQR.js"></script>
+    <script src="tv-scan.js"></script>
+    <script src="tour.js"></script>
+    <script src="daily-quote.js"></script>
+  </body>
+</html>
